@@ -1,0 +1,26 @@
+Microsoft Visual Studio Solution File, Format Version 7.00
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SM", "SM.vbproj", "{B1A47581-EDBA-4FC4-B080-9F8AC665F8D2}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SMSetup", "..\SMSetup\SMSetup.vdproj", "{804AEDAC-BA69-4475-B2F6-09879AD567FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		ConfigName.0 = Debug
+		ConfigName.1 = Release
+	EndGlobalSection
+	GlobalSection(ProjectDependencies) = postSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{B1A47581-EDBA-4FC4-B080-9F8AC665F8D2}.Debug.ActiveCfg = Debug|.NET
+		{B1A47581-EDBA-4FC4-B080-9F8AC665F8D2}.Debug.Build.0 = Debug|.NET
+		{B1A47581-EDBA-4FC4-B080-9F8AC665F8D2}.Release.ActiveCfg = Release|.NET
+		{B1A47581-EDBA-4FC4-B080-9F8AC665F8D2}.Release.Build.0 = Release|.NET
+		{804AEDAC-BA69-4475-B2F6-09879AD567FE}.Debug.ActiveCfg = Debug
+		{804AEDAC-BA69-4475-B2F6-09879AD567FE}.Debug.Build.0 = Debug
+		{804AEDAC-BA69-4475-B2F6-09879AD567FE}.Release.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
